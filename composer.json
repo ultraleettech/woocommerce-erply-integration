@@ -16,7 +16,7 @@
         "monolog/monolog": "^2.0",
         "symfony/routing": "^4.3",
         "doctrine/annotations": "^1.7",
-        "symfony/config": "^4.3",
+        "symfony/config": "^5.4",
         "ultraleet/wp-scheduler": "^0.1",
         "ultraleet/wp-requirements-checker": "^1.0-dev",
         "ultraleet/wp-settings": "^0.1.2"
